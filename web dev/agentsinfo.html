@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+
+        .container{
+            display: block;
+            margin-left: 350px;
+        }
+        /* Styles for the agent card */
+        .agent-card {
+            background-color: #f9f9f9;
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            max-width: 550px;
+        }
+
+        /* Avatar styles */
+        .avatar {
+            /* Add your avatar image here */
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background-color: #ccc;
+            margin-right: 20px;
+        }
+
+        /* Agent info styles */
+        .agent-info h2 {
+            font-size: 1.5rem;
+            margin: 0;
+        }
+
+        .agent-info p {
+            font-size: 0.9rem;
+            color: #555;
+            margin: 5px 0;
+        }
+
+        /* Counters styles */
+        .counters {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+
+        .counter {
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        /* About agent styles */
+        .about-agent {
+            margin-top: 20px;
+            font-size: 0.9rem;
+            color: #333;
+        }
+
+        .read-more {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        /* Deals in styles */
+        .deals-in {
+            margin-top: 20px;
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        /* Buttons styles */
+        .buttons {
+            margin-top: 20px;
+        }
+
+        .contact-agent,
+        .view-details {
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-right: 10px;
+            text-decoration: none;
+        }
+
+        .view-details {
+            background-color: #28a745;
+        }
+
+        .collapsible {
+            background-color: #eee;
+            color: #444;
+            cursor: pointer;
+            padding: 18px;
+            width: 100%;
+            border: none;
+            text-align: left;
+            outline: none;
+            font-size: 15px;
+        }
+
+        /* Style the collapsible content (hidden by default) */
+        .content {
+            padding: 0 18px;
+            display: none;
+            overflow: hidden;
+            background-color: #f1f1f1;
+        }
+
+        .about-place{
+            background-color: rgb(209, 126, 126);
+            padding: 8px;
+            color: black;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="agent-card">
+        <div class="avatar">
+            <!-- Add your agent's avatar image here -->
+        </div>
+        <div class="agent-info">
+            <h2>Sharun</h2>
+            <p>HIFI Ventures, Kalyan Nagar, Bangalore</p>
+            <p>RERA ID: PRM/KA/RERA/1251/309/AG/171021/000944</p>
+        </div>
+        <div class="counters">
+            <div class="counter">
+                <span>23</span> Properties for Sale
+            </div>
+            <div class="counter">
+                <span>29</span> Properties for Rent
+            </div>
+            <div class="counter">
+                <span>15</span> Deals Closed
+            </div>
+        </div>
+        <div class="about-agent">
+            <p>About Agent</p>
+            <button type="button" class="collapsible" onclick="toggleContent()">Karthikeyan is a passionate real estate consultant obsessed with
+                client requirements and matching the same.We aim for Quality projects and....</button>
+            <div class="content">
+                <p>Karthikeyan is a passionate real estate consultant obsessed with client requirements and matching the same. 
+                    We aim for Quality projects and Properties that match your requirements and budget, in Entire North Bangalore.
+                    My Dwelling is a Bangalore-based online platform for real estate trade where we do not just help you find the ideal
+                    real estate and ensure your buying journey is fast, smooth, and safe. Whether you are looking for a rented property or 
+                    planning to build your dream abode, you can find it at our portal. We also accomplish commercial property requirements 
+                    for both sale and rent. In short, My Dwelling is the one-stop solution for all your property needs in North Bangalore.
+                    We deal with Under-construction,Ready to Move in, Builder projects, and Resale of Apartments</p>
+            </div>
+
+            <script>
+                // JavaScript to toggle the content
+                function toggleContent() {
+                    var content = document.querySelector(".content");
+                    content.style.display = "block";
+                    var button = document.querySelector(".collapsible");
+                    button.style.display = "none";
+                }
+            </script>
+        </div>
+        <div class="deals-in">
+            <p>Deals In:</p>
+            <ul>
+                <li>Rent/Lease</li>
+                <li>Pre-launch</li>
+                <li>Original Booking</li>
+                <li>Resale</li>
+                <li>Others</li>
+                <!-- Add more deal types here -->
+            </ul>
+            <div class="about-place">
+                <p><p><b>Operates in</b></p>Kogilu, Jakkur, Hennur Gardens, Thanisandra, Agrahara Badavane, Horamavu, Kattigenahalli, Thirumenahalli,
+                     Krishnarajapura,Thanisandra Main Road, Kuvempu Layout Kothanur, Sonnathammanahalli, Chokkanahalli,
+                     Yelahanka, Jakkuru Layout, Bagalur Main Road, Hennur Main Road, Vidyaranyapura, BDS Nagar, Byrathi Bande</p>
+            </div>
+        </div>
+        <div class="buttons">
+            <button class="contact-agent"><a href="agentscontactinfo.html" style="text-decoration: none;">Contact Agent</a></button>
+        </div>
+    </div><br><br><br><br><br>
+    <!--2nd agent-->
+    <div class="agent-card">
+        <div class="avatar">
+            <!-- Add your agent's avatar image here -->
+        </div>
+        <div class="agent-info">
+            <h2>Sharun</h2>
+            <p>HIFI Ventures, Kalyan Nagar, Bangalore</p>
+            <p>RERA ID: PRM/KA/RERA/1251/309/AG/171021/000944</p>
+        </div>
+        <div class="counters">
+            <div class="counter">
+                <span>23</span> Properties for Sale
+            </div>
+            <div class="counter">
+                <span>29</span> Properties for Rent
+            </div>
+            <div class="counter">
+                <span>15</span> Deals Closed
+            </div>
+        </div>
+        <div class="about-agent">
+            <p>About Agent</p>
+            <button type="button" class="collapsible" onclick="toggleContent()">Karthikeyan is a passionate real estate consultant obsessed with
+                client requirements and matching the same.We aim for Quality projects and....</button>
+            <div class="content">
+                <p>Karthikeyan is a passionate real estate consultant obsessed with client requirements and matching the same. 
+                    We aim for Quality projects and Properties that match your requirements and budget, in Entire North Bangalore.
+                    My Dwelling is a Bangalore-based online platform for real estate trade where we do not just help you find the ideal
+                    real estate and ensure your buying journey is fast, smooth, and safe. Whether you are looking for a rented property or 
+                    planning to build your dream abode, you can find it at our portal. We also accomplish commercial property requirements 
+                    for both sale and rent. In short, My Dwelling is the one-stop solution for all your property needs in North Bangalore.
+                    We deal with Under-construction,Ready to Move in, Builder projects, and Resale of Apartments</p>
+            </div>
+
+            <script>
+                // JavaScript to toggle the content
+                function toggleContent() {
+                    var content = document.querySelector(".content");
+                    content.style.display = "block";
+                    var button = document.querySelector(".collapsible");
+                    button.style.display = "none";
+                }
+            </script>
+        </div>
+        <div class="deals-in">
+            <p>Deals In:</p>
+            <ul>
+                <li>Rent/Lease</li>
+                <li>Pre-launch</li>
+                <li>Original Booking</li>
+                <li>Resale</li>
+                <li>Others</li>
+                <!-- Add more deal types here -->
+            </ul>
+            <div class="about-place">
+                <p><p><b>Operates in</b></p>Kogilu, Jakkur, Hennur Gardens, Thanisandra, Agrahara Badavane, Horamavu, Kattigenahalli, Thirumenahalli,
+                     Krishnarajapura,Thanisandra Main Road, Kuvempu Layout Kothanur, Sonnathammanahalli, Chokkanahalli,
+                     Yelahanka, Jakkuru Layout, Bagalur Main Road, Hennur Main Road, Vidyaranyapura, BDS Nagar, Byrathi Bande</p>
+            </div>
+        </div>
+        <div class="buttons">
+            <button class="contact-agent"><a href="agentscontactinfo.html" style="text-decoration: none;">Contact Agent</a></button>
+        </div>
+    </div>
+    </div>
+    
+</body>
+</html>

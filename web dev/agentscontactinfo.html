@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <style>
+        .contact-form {
+            width: 300px;
+            padding: 20px;
+            background-color: white;
+            border-radius: 5px;
+            border: 3px solid #040404; /* Add border */
+            margin-left: 470px;
+        }
+
+        form input,
+        form select,
+        form button {
+            margin-bottom: 10px;
+        }
+
+        .phone {
+            display: flex;
+        }
+
+        button[type="submit"] {
+            background-color: #eb4e24;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-left: 90px;
+        }
+        .contact-form1 input[type=text], .contact-form1 input[type=email] {
+            width: 80%;
+            padding: 15px;
+            margin: 5px 0 22px 0;
+            border: 2px;
+            background: #f1f1f1;
+        }
+        .contact-form select{
+            width: 35%;
+            padding: 15px;
+            margin: 5px 0 22px 0;
+            border: 2px;
+            background: #f1f1f1;
+        }
+        .contact-form1 input[type=tel]{
+            width: 50%;
+            padding: 15px;
+            margin: 5px 0 22px 0;
+            border: 2px;
+            background: #f1f1f1;
+        }
+    </style>
+</head>
+<body>
+    <div class="contact-form">
+        <h2>Fill out this one-time contact form</h2>
+        <p>We will share advertiser's details over email.</p>
+        <form class="contact-form1">
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <div class="phone">
+                <select name="country-code">
+                    <option value="+91">IND +91</option>
+                </select>
+                <input type="tel" placeholder="Mobile Number" required>
+            </div>
+            <label><input type="checkbox" required> I agree to MagicBricks' <a href="T&C.html">Terms of Use</a></label>
+            <button type="submit">Contact Agent</button>
+        </form>
+    </div>
+</body>
+</html>

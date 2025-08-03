@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Page</title>
+</head>
+<body style="text-align: center; background-color: bisque;">
+
+<h2>Sign Up Form</h2>
+
+<form action="3.html" method="post" onsubmit="return validateForm()">
+    <label for="fname">First Name:</label>
+    <input type="text" id="fname" name="fname" required placeholder="First name"><br><br>
+  
+    <label for="lname">Last Name:</label>
+    <input type="text" id="lname" name="lname" required placeholder="Last name"><br><br>
+  
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" name="phone" required placeholder="Phone number"><br><br>
+  
+    <label for="email">Email ID:</label>
+    <input type="email" id="email" name="email" required placeholder="Email-id"><br><br>
+  
+    Password:<input type="password" id="password" name="password" required><br><br>
+    Confirm Password:<input type="password" id="confirm_password" name="confirm_password" required><br><br>
+  
+    <script type="text/javascript">
+      function validateForm() {
+        var password = document.getElementById("password").value;
+        var confirmPassword = document.getElementById("confirm_password").value;
+  
+        if (password !== confirmPassword) {
+          alert("Password and Confirm Password do not match");
+          return false;
+        }
+  
+        return true;
+      }
+    </script>
+  
+    <button><a href="home.html">Sign Up</a></button><br><br>
+  </form>
+  
+
+</body>
+</html>

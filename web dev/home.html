@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Double Navigation Bars</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <script src="home.js"></script>
+    
+    <!-- First Navbar -->
+    <div class="navbar1">
+        <img src="logo4.png" class="logo">
+    </div>
+
+    
+
+    <!-- Content goes here -->
+
+    <!-- Second Navbar -->
+    <div class="navbar2">
+        <div class="dropdown-rent">
+            <button onclick="myFunctionrent()" class="dropbtn-rent">Rent</button>
+            <div id="myDropdownrent" class="dropdown-content-rent">
+            <div class="dropdown-column-rent">
+            <div class="dropdown-label-rent">Popular Choices</div>
+                <a href="#" >Furnished Homes</a><br>
+                <a href="#" >Immediately available</a><br>
+                <a href="#" >Bachelor friendly Homes</a><br> 
+            </div>
+            <div class="dropdown-column-rent">
+                <div class="dropdown-label-rent">Property Types</div>
+                <a href="#" >Flats for rent in Bengaluru</a><br>
+                <a href="#" >Villa for rent in Bengaluru</a><br>
+                <a href="#" >PG in Bengaluru</a><br>
+                <a href="#" >Office Space in Bengaluru</a><br>
+            </div>
+            <div class="dropdown-column-rent">
+                <div class="dropdown-label-rent">Explore</div>
+                <a href="#" >Localities</a><br>
+                <a href="#" >Find an Agent</a><br>
+                <a href="#" >Rent Agreement</a><br>
+            </div>
+            <div class="dropdown-column-rent">
+                <div class="dropdown-label-rent">Budget</div>
+                <a href="#" >Under ₹10,000</a><br>
+                <a href="#" >₹10,000 - ₹15,000</a><br>
+                <a href="#" >₹15,000 - ₹25,000</a><br>
+                <a href="#" >Above ₹25,000</a><br>
+                </div>
+            </div>
+          </div>
+
+        <div class="dropdown-sell">
+            <button onclick="myFunctionsell()" class="dropbtn-sell">Sell</button>
+            <div id="myDropdownsell" class="dropdown-content-sell">
+            <div class="dropdown-column-sell">
+            <div class="dropdown-label-sell">For Owner</div>
+                <a href="#" >Post Property</a><br>
+                <a href="#" >My Dashboard</a><br> 
+            </div>
+            <div class="dropdown-column-sell">
+                <div class="dropdown-label-sell">For Agent & Builder</div>
+                <a href="#" >My Dashboard</a><br>
+                <a href="#" >Ad Packages</a><br>
+            </div>
+            <div class="dropdown-column-sell">
+                <div class="dropdown-label-sell">Selling Tools</div>
+                <a href="#" >Property Valuation</a><br>
+                <a href="#" >Rates & Trends</a><br>
+                <a href="#" >Find an Agent</a><br>
+            </div>
+            </div>
+          </div>
+        <div class="dropdown-buy">
+            <button onclick="myFunctionbuy()" class="dropbtn-buy">Buy</button>
+            <div id="myDropdownbuy" class="dropdown-content-buy">
+            <div class="dropdown-column-buy">
+            <div class="dropdown-label-buy">Popular Choices</div>
+                <a href="#" >Ready to Move</a><br>
+                <a href="#" >Budget Moves</a><br> 
+            </div>
+            <div class="dropdown-column-buy">
+                <div class="dropdown-label-buy">Property Types</div>
+                <a href="#" >Flats in Bengaluru</a><br>
+                <a href="#" >Villa in Bengaluru</a><br>
+            </div>
+            <div class="dropdown-column-buy">
+                <div class="dropdown-label-buy">Explore</div>
+                <a href="#" >Localities in Bengaluru</a><br>
+                <a href="#" >Projects in Bengaluru</a><br>
+                <a href="#" >Find an Agent</a><br>
+            </div>
+            <div class="dropdown-column-buy">
+                <div class="dropdown-label-buy">Budget</div>
+                <a href="#" >Under 50 lakhs</a><br>
+                <a href="#" >₹50lakhs - ₹1Cr</a><br>
+                <a href="#" >₹1.5Cr - ₹1.5Cr</a><br>
+                <a href="#" >Above ₹1.5Cr</a><br>
+                </div>
+            </div>
+          </div>
+        <img src="menuicon.png" class="menuiconimg" >
+        <div class="dropdown">
+            <button onclick="myFunctionmenu()" class="dropbtn">Menu</button>
+            <div id="myDropdown" class="dropdown-content">
+              <a href="#Packers and Movers">Packers and Movers</a>
+              <a href="#Furniture">Furniture</a>
+              <a href="#Buyer Plans">Buyer Plans</a>
+              <a href="#Seller Plans">Seller Plans</a>
+              <a href="#Owner Plans">Owner Plans</a>
+              <a href="#Tenant Plans">Tenant Plans</a>
+            </div>
+          </div>
+    </div>
+    <div class="welcome-message">
+        Welcome Back! Let's continue your search
+    </div>
+    
+    
+        <form action="/search" method="get" class="search-bar">
+        
+            <label for="location">Location:</label>
+            <select id="location" name="location" class="search-loc">
+                <!-- Example option, you can replace or remove it -->
+                <option value="newDelhi">New Delhi</option> 
+                <option value="newDelhi">Bangalore</option> 
+                <option value="newDelhi">Mumbai</option> 
+                <option value="newDelhi">Chennai</option> 
+                <option value="newDelhi">Kolkota</option> 
+                <option value="newDelhi">Hyderabad</option> 
+                <option value="newDelhi">Ahmedabad</option> 
+                <option value="newDelhi">Pune</option>
+             </select>
+
+             <label for="propertyType">Property type:</label>
+             <select id="propertyType" name="propertyType" class="search-prop">
+                 <!-- Example option, you can replace or remove it --> 
+                 <option value="flat">1 RK</option>
+                 <option value="flat">1 BHK</option> 
+                 <option value="flat">2 BHK</option> 
+                 <option value="flat">3 BHK</option> 
+                 <option value="flat">4 BHK</option> 
+                 <option value="flat">5 BHK</option> 
+                 
+              </select>
+        
+              <label for="budger">Budget:</label>
+              <select id="budget" name="budget" class="search-bud">
+                  <!-- Example option, you can replace or remove it -->
+                  <option value="">Select Budget</option> 
+                  <option value="">30,000</option> 
+                  <option value="">40,000</option> 
+                  <option value="">50,000</option> 
+                  <option value="">60,000</option> 
+                  <option value="">70,000</option> 
+                  <option value="">80,000</option> 
+                  <option value="">1,00,000</option> 
+               </select>
+
+               <input type='submit' value='Search'>
+          </form>
+        </div><br><br>
+  
+        <div class="db">
+        <h2 style="text-align: center;"><u><b>Properties by owners</b></u></h2>
+        <div class="db-box-container">
+            <!-- Repeat this block for each box -->
+            <div class="box">
+                <img src="off1.png" alt="Office Space">
+                <div class="details">
+                    <h3>OFFICE SPACE</h3>
+                    <p class="amount">₹25000/month</p>
+                    <p>Area: 190 sq. ft.</p>
+                    <p>Locality: Indranagar</p>
+                    <p>Posted Date: 2018-02-27</p>
+                    <p>Owner: Raj das</p>
+                </div>
+            </div>
+            <div class="box">
+                <img src="shop1.png" alt="Shop">
+                <div class="details">
+                    <h3>Shop</h3>
+                    <p class="amount">₹10000/month</p>
+                    <p>Area: 200 sq. ft.</p>
+                    <p>Locality: Downtown</p>
+                    <p>Posted Date: 2019-05-29</p>
+                    <p>Owner: Jany</p>
+                </div>
+            </div>
+            <div class="box">
+                <img src="off2.png" alt="Office Space">
+                <div class="details">
+                    <h3>OFFICE SPACE</h3>
+                    <p class="amount">₹25000/month</p>
+                    <p>Area: 210 sq. ft.</p>
+                    <p>Locality: Shakti sagar</p>
+                    <p>Posted Date: 2015-04-24</p>
+                    <p>Owner: Jack ban</p>
+                </div>
+            </div>
+            <div class="box">
+                <img src="showroom1.png" alt="Showroom">
+                <div class="details">
+                    <h3>Showroom</h3>
+                    <p class="amount">₹15000/month</p>
+                    <p>Area: 150 sq. ft.</p>
+                    <p>Locality:RR nagar</p>
+                    <p>Posted Date: 2020-08-7</p>
+                    <p>Owner: Smith Doe</p>
+                </div>
+            </div>
+            <div class="box">
+                <img src="shop2.png" alt="Shop">
+                <div class="details">
+                    <h3>Shop</h3>
+                    <p class="amount">₹10000/month</p>
+                    <p>Area: 180 sq. ft.</p>
+                    <p>Locality: JP nagar</p>
+                    <p>Posted Date: 2018-02-28</p>
+                    <p>Owner: John Doe</p>
+                </div>
+            </div>
+        </div><br><br><br>
+            
+            <!-- Repeat other boxes here -->
+        <div class="db1">
+            <h2 style="text-align: center;" ><u><b>Shops Suitable for your Business</b></u></h2>
+            <div class="box-container-db1">
+            <!-- Repeat this block for each box -->
+            <div class="box-db1">
+                <img src="jew.png" alt="Office Space" >
+                <div class="details-db1">
+                    <h3>Jewellery Shop</h3>
+                    <a href="#">See 33 properties for Sale->></a><br>
+                    <a href="#">See 40 properties for Rent->> </a>
+                </div>
+            </div>
+            <div class="box-db1">
+                <img src="gym2.png" alt="Shop">
+                <div class="details-db1">
+                    <h3>Gym</h3>
+                    <a href="#">See 35 properties for Sale->></a><br>
+                    <a href="#">See 53 properties for Rent->> </a>
+                    
+                </div>
+            </div>
+            <div class="box-db1">
+                <img src="ff.png" alt="Office Space" >
+                <div class="details-db1">
+                    <h3>FastFood Shop</h3>
+                    <a href="#">See 21 properties for Sale->></a><br>
+                    <a href="#">See 38 properties for Rent->> </a>
+                </div>
+            </div>
+            <div class="box-db1">
+                <img src="tkitchen.png" alt="Showroom">
+                <div class="details-db1">
+                    <h3>Cloud Kitchen</h3>
+                    <a href="#">See 48 properties for Sale->></a><br>
+                    <a href="#">See 50 properties for Rent->> </a>
+                </div>
+            </div>
+            <div class="box-db1">
+                <img src="clinic2.png" alt="Shop" >
+                <div class="details-db1">
+                    <h3>Clinic</h3>
+                    <a href="#">See 23 properties for Sale->></a><br>
+                    <a href="#">See 60 properties for Rent->> </a>
+                </div>
+        </div></div></div><br><br><br>
+ 
+        <div class="db2">
+        <h2 style="text-align: center;" ><u><b>Property Services</b></u></h2>
+            <div class="box-container-db2">
+            <!-- Repeat this block for each box -->
+            <div class="box-db2" id="agreement">
+                <img src="agreement.png" alt="Office Space" >
+                <div class="details-db2">
+                    <h3><a href="agreement.html">Rental Agreement</a></h3>
+                    <p>Online agreement drafting & stamping with home delivery</p>    
+                </div>
+            </div>
+            <div class="box-db2" id="packers">
+                <img src="packers.png" alt="Office Space" >
+                <div class="details-db2">
+                    <h3> <a href="packing.html">Packers & Movers</a></h3>
+                    <p> Home shifting and vehicle shifting at guaranteed lowest prices</p>
+                </div>    
+            </div>
+            
+            <!-- Repeat other boxes here -->
+        </div><br><br><br>
+
+        <div class="emi-calculator-box">
+            <img src="calculator.jpg" alt="EMI Calculator Icon">
+            <h2>EMI Calculator</h2>
+            <p>Know how much you'll have to pay every month on your loan</p>
+            <a href="emicalculator.html" class="view-now-button">View now &rarr;</a>
+        </div><br><br><br>
+
+    
+
+
+    <footer class="footer0" style="border: 1px solid black; padding: 10px; display: flex; 
+                    flex-wrap: wrap; justify-content: space-between;">
+        <div class="about" style="flex: 1; max-width: 300px;">
+            <h3>About RentRight</h3>
+            <p>RentRight is a full stack service provider for all real estate needs...<a href="#">Read more</a></p>
+        </div>
+    
+        <div class="network" style="flex: 1; max-width: 300px;">
+            <h3>More from our Network</h3>
+            <!-- List of network links -->
+            <ul style="font-size: smaller;">
+                <li><a href="https://timesofindia.indiatimes.com/">Times of India</a></li>
+                <li><a href="https://economictimes.indiatimes.com/?from=mdr">Economic Times</a></li>
+                <li><a href="https://navbharattimes.indiatimes.com/">Navbharat Times</a></li>
+                <li><a href="https://www.indiatimes.com/">India Times</a></li>
+                <li><a href="https://www.filmfare.com/">Filmfare</a></li>
+                <li><a href="https://www.mensxp.com/">MensXP</a></li>
+            </ul>
+        </div>
+    
+        <div class="properties" style="flex: 1; max-width: 300px;">
+            <h3>Properties in India</h3>
+            <p style="font-size: smaller;">Property in New Delhi | Property in Mumbai | Property in Chennai | Property in Pune | Property in Noida</p>
+        </div>
+    
+        <div class="projects" style="flex: 1; max-width: 300px;">
+            <h3>New Projects in India</h3>
+            <p style="font-size: smaller;">New Projects in New Delhi | New Projects in Mumbai | New Projects in Chennai | New Projects in Pune </p>
+        </div>
+    
+       
+    </footer>
+    
+    
+    <!-- Sitemap, terms & conditions, etc. -->
+    
+    
+    <button class="social-login facebook"><img src="fb.png" alt="facebook" height="15" width="15"></button>
+    <button class="social-login instagram"><img src="insta.png" alt="instagram" height="15" width="15"></button>
+    <button class="social-login linkedin"><img src="linkdn.png" alt="linkedin" height="15" width="15"></button><br><br>
+    
+    <div class="footer1" style="display: flex; justify-content: space-around;">
+        <a href="https://maps.google.com/">Sitemap</a>
+        <a href="T&C.html">Terms and Conditions</a>
+        <a href="policy.html">Privacy Policy</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="help.html">Help Center</a>
+    </div>
+
+    <p class="disclaimer">Disclaimer: Magicbricks Realty Services Limited is only an intermediary offering its platform to advertise properties of Seller for a 
+        Customer/Buyer/User coming on its Website and is not and cannot be a party to or privy to or control in any manner any transactions between the Seller and the Customer/Buyer/User.
+        All the offers and discounts on this Website have been extended by various Builder(s)/Developer(s) who have advertised their products. Magicbricks is only communicating the offers
+        and not selling or rendering any of those products or services.It neither warrants nor is it making any representations with respect to offer(s) made on the site. 
+        Magicbricks Realty Services Limited shall neither be responsible nor liable to mediate or resolve any disputes or disagreements between the Customer/Buyer/User and the Seller
+        and both Seller and Customer/Buyer/User shall settle all such disputes without involving Magicbricks Realty Services Limited in any manner.</p>
+    
+           
+     <!-- Copyright information -->
+     <div class="footer2">
+        <h3 >All trademarks, logos and names are properties of their respective owners. 
+            All Rights Reserved. © Copyright 2024 Magicbricks Realty Services Limited.</h3></div>  
+        
+        
+
+     
+</footer>
+</body>
+</html>
+

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html ng-app="EMICalculatorApp">
+<head>
+    <style>
+        /* Add custom CSS styles here */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+        }
+        .calculator-container {
+            width: 300px;
+            padding: 20px;
+            background-color: white;
+            border-radius: 5px;
+            border: 3px solid #040404; /* Add border */
+            margin-left: 470px;
+        }
+        .input-field {
+            margin-bottom: 10px;
+        }
+        .number-button, .operation-button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #007bff;
+            color: #ffffff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-left:80px ;
+        }
+        .number-button:hover, .operation-button:hover {
+            background-color: #0056b3;
+        }
+        .result {
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+        input[type=number], select {
+            width: 100%;
+            padding: 12px 20px;
+            margin: 8px 0;
+            display: inline-block;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+          }
+        table {
+            border-collapse: collapse;
+            width:fit-content;
+            border: 2px ;
+            border-color: black;
+            margin-left:360px;
+        }
+        th, td {
+            border: 1px solid #dddddd;
+            text-align: left;
+            padding: 8px;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        .articles-div{
+          margin-left: 60px;
+          margin-right: 80px;
+          text-align: justify;
+        }
+        .opacity{
+          color: rgba(0,0,0,0.5);
+        }
+    </style>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-controller="EMICalculatorController">
+    <div class="calculator-container">
+      <form class="form-container">
+      <div>
+        <label for="loanAmount"><b>Loan Amount (₹):</b></label><br>
+        <input type="number" id="loanAmount" placeholder="Enter the loan amount" ng-model="loanAmount">
+        </div>
+        <div>
+            <label for="loanTenure"><b>Loan Tenure (months):</b></label><br>
+            <input type="number" id="loanTenure" placeholder="Enter the loan tenure period" ng-model="loanTenure">
+        </div>
+        <div>
+            <label for="interestRate"><b>Interest Rate (% per annum):</b></label><br>
+            <input type="number" id="interestRate" placeholder="Enter the interest rate per annum" ng-model="interestRate">
+        </div>
+        <button ng-click="calculateEMI()" class="number-button">Calculate EMI</button>
+        <div class="result">
+            <strong>EMI:</strong> ₹{{ calculatedEMI }}
+        </div>
+      </form>
+    </div>
+    <div class="articles-div">
+    <article>
+      <h2>Home Loan EMI Calculator</h2>
+      <p>A home loan EMI calculator is a tool that helps you calculate your monthly instalments (EMIs) with just one click. 
+        Home loan calculator is really helpful and can be used easily by any individual who wants to know their Home Loan EMIs in advance.</p>
+      <P>To calculate your Home loan EMI, you need to enter the loan amount, interest rate, and the tenure of the loan.</P>
+    </article>
+
+    <article>
+      <h2>How to use Home Loan EMI Calculator</h2>
+      <p>Magicbricks Home loan calculator is very easy to use. Any individual who is looking to get a home loan or has already taken a loan can
+         use it to check their EMIs.Take the following steps to check EMIs using this calculator:</p>
+      <P class="opacity">Step 1: Enter the amount you want to borrow<br>
+         Step 2: Enter the tenure (in years) for which you want to borrow<br>
+         Step 3: Enter the rate of interest<br>
+         Step 4: Click on “Calculate Your EMI”</P>
+      <p class="opacity">After you take all these steps, you will be able to view your monthly instalment on your home loan.</p>
+    </article>
+
+    <article>
+      <h2>How the Home Loan Calculator Helps You</h2>
+      <p>Using the EMI calculator to know your EMIs in advance can be helpful in many ways. Check out some of the reasons why you should use it:
+
+        <p><b>How much should you borrow?</b></p>
+         <p class="opacity">The calculator can help you decide the home loan amount, based on how much EMI you can afford to pay from your income. 
+          In other words, you can plan your finances better.</p>
+        
+        <p><b>How long should the tenure be?</b></p>
+        <p class="opacity">Knowing the EMI you can afford to pay every month, you can determine the right tenure for your loan.</p>
+        
+        <p><b>How much down payment should you make?</b></p>
+        <p class="opacity">Using the home loan EMI calculator, you can figure out how much you should pay as the down payment, 
+           in order to save maximum on your interest while keeping your EMIs to minimum.</p>
+    </article>
+
+    <article>
+      <h2>Factors Affecting Home Loan EMI</h2>
+      <p>There are multiple factors that can affect your home loan EMI. Check out some of the key factors below:</p>
+
+         <p><b>Loan amount:</b><div class="opacity">The loan amount your borrow affects your EMI. Higher the amount you borrow, the higher your EMI.</div></p>
+        
+        <p><b>Loan tenure:</b><div class="opacity"> The tenure for which you take a home loan also affects your instalments.If the tenure is longer, your EMI will be lower. 
+          Remember, longer tenure also means you pay more interest over the period as compared to a shorter tenure loan.</div></p>
+        
+        <p><b>Interest rate:</b><div class="opacity">In case of floating interest rate loans, your EMI will change in line with the fluctuations in interest rates. 
+          If the rate goes up, your EMI also goes up.</div></p>
+
+        <p><b>An Illustration to understand how your EMI changes with these factors:</b>
+          <div class="opacity">The table below shows estimated EMI based on different loan amounts and tenures.</div></p>
+
+          <table>
+            <tr>
+              <th colspan="4">Estimated EMI* (assuming rate of interest at 7% p.a.)</th>
+            </tr>
+            <tr>
+                <th>Tenure</th>
+                <th>Loan amount<br>Rs 30 Lakhs</th>
+                <th>Loan amount<br>Rs 60 Lakhs</th>
+                <th>Loan amount<br>Rs 1 Crore</th>
+            </tr>
+            <tr>
+                <td>5 years</td>
+                <td>Rs 59,403</td>
+                <td>Rs 1,18,806</td>
+                <td>Rs 1,98,011</td>
+            </tr>
+            <tr>
+                <td>10 years</td>
+                <td>Rs 34,832</td>
+                <td>Rs 69,665</td>
+                <td>Rs 1,16,108</td>
+            </tr>
+            <tr>
+                <td>20 years</td>
+                <td>Rs 23,259</td>
+                <td>Rs 46,518</td>
+                <td>Rs 77,530</td>
+            </tr>
+            <tr>
+                <td>30 years</td>
+                <td>Rs 19,959</td>
+                <td>Rs 39,918</td>
+                <td>Rs 66,530</td>
+            </tr>
+        </table>
+        <p style="color: rgba(0,0,0,0.5);">*For illustrative purposes only. The actual EMI amount may vary based on the rate of interest determined by the bank for you.</p>
+        
+    </article>
+
+    <article>
+      <h2>How to Reduce Your Home Loan EMI</h2>
+      <p>If you are looking to get a new home loan or if you already have one, here are some tips to help you reduce your home loan EMI:</p>
+      <ul class="opacity">
+        <li>Check with multiple lenders before finalizing your loan. Choose the one that offers you the best deal.</li><br>
+        <li>Don’t borrow more than you can afford. If you can’t afford to repay on time, don’t borrow.</li><br>
+        <li>Make a higher down payment. Lower the amount you borrow, lower the EMI.</li><br>
+        <li>Choose a longer tenure (but this also means you will be paying more interest over the period).</li><br>
+        <li>Make a prepayment on your loan, if and when possible.</li><br>
+        <li>Apply for a balance transfer home loan to get a better deal.</li>
+      </ul>
+    </article>
+    </div>
+
+    <script>
+        angular.module('EMICalculatorApp', [])
+            .controller('EMICalculatorController', function ($scope) {
+                $scope.calculateEMI = function () {
+                    const principal = parseFloat($scope.loanAmount);
+                    const rate = parseFloat($scope.interestRate) / 100 / 12;
+                    const months = parseFloat($scope.loanTenure);
+
+                    const interest = (principal * rate) / (1 - Math.pow(1 + rate, -months));
+                    const emi = interest.toFixed(2);
+
+                    $scope.calculatedEMI = emi;
+                };
+            });
+    </script>
+</body>
+</html>

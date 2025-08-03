@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .container {
+            display: flex;
+            justify-content:space-between; /* Distribute boxes evenly */
+        }
+        
+        .see-all{
+            float: right;
+            margin-right: 40px;
+        }
+
+        .agent-box {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin: 10px;
+            display: inline-block;
+            width: 300px;
+        }
+
+        .properties {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .vertical-line {
+            border-left: 1px solid #000;
+            height: 100%;
+            margin: 0 10px;
+        }
+
+        .agent-above{
+            background-color: aqua;
+            height: 50px;
+        }
+        .theme1{
+            background-color: #7c787a;
+            height: 1%;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="agent-box">
+        <div class="agent-above">MB Preferred Karthikeyan
+            <img src="agent.jpg" alt="agent-photo" height="50px" width="50px" style="float: right;">
+        </div>
+        <p>Operating Since 2001<span class="vertical-line"></span>Buyers Served 2000+</p><hr class="theme1">
+        <div class="properties">
+            <p>42 Properties for Sale<span class="vertical-line"></span>11 Properties for Rent</p>
+        </div>
+    </div>
+    <div class="horizontal-line"></div>
+
+    <div class="agent-box">
+        <div class="agent-above">MB Preferred Karthikeyan
+            <img src="agent.jpg" alt="agent-photo" height="50px" width="50px" style="float: right;">
+        </div>
+        <p>Operating Since 2001<span class="vertical-line"></span>Buyers Served 2000+</p><hr class="theme1">
+        <div class="properties">
+            <p>42 Properties for Sale<span class="vertical-line"></span>11 Properties for Rent</p>
+        </div>
+    </div>
+
+    <div class="agent-box">
+        <div class="agent-above">MB Preferred Karthikeyan
+            <img src="agent.jpg" alt="agent-photo" height="50px" width="50px" style="float: right;">
+        </div>
+        <p>Operating Since 2001<span class="vertical-line"></span>Buyers Served 2000+</p><hr class="theme1">
+        <div class="properties">
+            <p>42 Properties for Sale<span class="vertical-line"></span>11 Properties for Rent</p>
+        </div>
+    </div>
+    <div class="agent-box">
+        <div class="agent-above">MB Preferred Karthikeyan
+            <img src="agent.jpg" alt="agent-photo" height="50px" width="50px" style="float: right;">
+        </div>
+        <p>Operating Since 2001<span class="vertical-line"></span>Buyers Served 2000+</p><hr class="theme1">
+        <div class="properties">
+            <p>42 Properties for Sale<span class="vertical-line"></span>11 Properties for Rent</p>
+        </div>
+    </div>
+    </div>
+    <button class="see-all"><a href="agentsinfo.html">see all</a></button>
+    
+
+    <!-- Repeat .agent-box for other agents -->
+</body>
+</html>
